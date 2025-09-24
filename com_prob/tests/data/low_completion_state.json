@@ -1,0 +1,23 @@
+{
+  "activity_id": "A2001",
+  "activity_name": "Landscaping and Site Cleanup",
+  "planned_duration": 15,
+  "wbs_id": "WBS-LND",
+  "wbs_name": "Site Landscaping",
+  "context": {
+    "location": "Site B",
+    "sector": "Infrastructure",
+    "project_size_class": "Large"
+  },
+  "predecessors": ["A1999"],
+  "successors": [],
+  "resources": ["Crew B"],
+  "activity_type": "Finishing",
+  "available_actions": ["Start", "Delay", "Accelerate", "Skip QA"],
+  "activities_count": 17,
+  "slip_percentage": 0.7,
+  "stacking_index": 0.85,
+  "weather_risk": 0.8,
+  "news_sentiment": 15,
+  "economic_indicators": 0.9
+}

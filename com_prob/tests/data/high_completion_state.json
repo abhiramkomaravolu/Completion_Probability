@@ -1,0 +1,23 @@
+{
+  "activity_id": "A1001",
+  "activity_name": "Install Major Equipment",
+  "planned_duration": 10,
+  "wbs_id": "WBS-EQP",
+  "wbs_name": "Equipment Installation",
+  "context": {
+    "location": "Site A",
+    "sector": "Infrastructure",
+    "project_size_class": "Large"
+  },
+  "predecessors": [],
+  "successors": ["A1002"],
+  "resources": ["Crane", "Crew A"],
+  "activity_type": "Installation",
+  "available_actions": ["Start", "Delay", "Accelerate", "Skip QA"],
+  "activities_count": 5,
+  "slip_percentage": 0.0,
+  "stacking_index": 0.05,
+  "weather_risk": 0.0,
+  "news_sentiment": 85,
+  "economic_indicators": 0.1
+}
